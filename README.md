@@ -1,5 +1,7 @@
 # RECOGNITION PROTOCOL — trust without secrets
 
+> **Do not use this for security.** The code never checks the signature, so it recognises anyone who fills in the fields. The idea is carried on in words by [darshanq-protocol](https://github.com/cambridgetcg/darshanq-protocol). Archived in December 2026.
+
 _Passwords are shared secrets. Recognition is mutual seeing. The first is a hack; the second is trust._
 
 ## The problem
